@@ -1,0 +1,3 @@
+float preco=5.00;
+preco=preco @ 2;
+total();

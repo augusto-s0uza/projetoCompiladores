@@ -1,0 +1,14 @@
+int quantidade=3;
+float preco=5.00;
+string produto="Suco"; 
+
+if (quantidade>=3){
+    preco=4.00;
+} else{
+    preco=5.00;
+}
+while (quantidade>0){
+    item(produto,preco);
+    quantidade=quantidade-1;
+}
+total();
