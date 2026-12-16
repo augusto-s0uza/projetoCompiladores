@@ -1,0 +1,3 @@
+string produto = "Suco";
+int quantidade = produto + 5;
+total();

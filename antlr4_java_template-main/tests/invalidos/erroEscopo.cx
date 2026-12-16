@@ -1,0 +1,8 @@
+int quantidade = 3;
+
+if (quantidade > 0) {
+    float preco = 5.00;
+}
+
+item("Suco", preco);
+total();
