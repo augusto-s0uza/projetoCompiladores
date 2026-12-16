@@ -1,0 +1,3 @@
+int quantidade = 3;
+item("Suco", preco);
+total();

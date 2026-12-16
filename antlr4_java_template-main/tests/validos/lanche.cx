@@ -1,0 +1,6 @@
+float preco = 3.50 + 2 * 2.00;
+
+item("Sanduíche", preco);
+item("Suco", 2.50);
+
+total();
